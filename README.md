@@ -57,3 +57,9 @@ Open-Meteo receives the chosen city's coordinates over HTTPS. Nearest-city selec
 - [Open-Meteo](https://open-meteo.com/): personal non-commercial use.
 - [NASA SVS CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/), LRO/LROC, Arizona State University.
 - Лицензии компонентов Microsoft включены / Microsoft component licenses are included.
+
+
+## Полная прозрачность / Full transparency
+
+- В настройках 4.0 добавлен отдельный переключатель «Полная прозрачность»: рабочий стол и значки видны сквозь свободную часть виджета при любом размере. Часы, погода, надписи и анимация сохраняются. Обычный бегунок и тема возвращаются при выключении режима.
+- Jekk Glass 4.0 includes a dedicated Full transparency switch: desktop icons remain visible through the clear areas at any widget size, while the clock, weather, text and animations stay visible. The original slider and theme are restored when the mode is turned off.
