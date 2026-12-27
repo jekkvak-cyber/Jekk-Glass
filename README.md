@@ -1,32 +1,59 @@
-# Jekk Glass 3.0
+# Jekk Glass 4.0
 
-**Стеклянный виджет часов и погоды для Windows 11 x64**  
-Автор: **jekkvak** · самостоятельный проект
+Стеклянный виджет часов и погоды для Windows 11 x64 / Glass flip clock and weather widget for Windows 11 x64.
 
-![Живой виджет](Jekk-Glass-3.0-Widget-v303.png)
-![Настройки](Jekk-Glass-3.0-Settings-v303.png)
+**Автор / Author:** jekkvak · независимый проект / independent project.
+
+![Sun / Солнце](Jekk-Glass-4.0-Sun-EN.png)
+![Moon / Луна](Jekk-Glass-4.0-Moon-EN.png)
+![Clouds / Облака](Jekk-Glass-4.0-Clouds-EN.png)
+![Thunderstorm / Гроза](Jekk-Glass-4.0-Storm-EN.png)
+![Settings / Настройки](Jekk-Glass-4.0-Settings-EN.png)
+
+*Скриншоты демонстрируют тестовые погодные сценарии / Screenshots show demo weather scenarios.*
+
+## Скачать / Download
+
+[Последний выпуск / Latest release](https://github.com/jekkvak-cyber/Jekk-Glass/releases/latest) · [Windows x64 Setup 4.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v4.0.0/Jekk-Glass-4.0-Setup-x64.exe)
 
 ## Возможности
 
-- Перелистывающиеся часы, дата, реальная фаза Луны.
-- Текущая погода и прогноз на 5 дней, обновление каждые 60 минут; облака, дождь, снег, гроза, ветер, туман.
-- Автоопределение ближайшего города через геолокацию Windows и ручной поиск по автономной базе 64 811 городов.
-- Масштаб 300–1425 px; пять цветовых тем и регулировка прозрачности стекла.
-- Перетаскивание, сохранение положения, режим поверх окон, автозагрузка по желанию.
+- Перекидные часы, дата, 31 фаза Луны из фотографической 4K-карты NASA/LRO.
+- Текущая и ощущаемая температура, прогноз на 5 дней, анимированные погодные эффекты: солнце, облака, дождь, снег, гроза, ветер, туман.
+- Обновление погоды сразу при запуске или смене города, далее каждый час.
+- Автоматический выбор города по геолокации Windows и ручной поиск по базе 64 811 городов.
+- Русский, английский, упрощённый китайский (简体中文); переключатель языка с сохранением выбора, международные названия городов.
+- Масштаб 300–1425 px, шесть оттенков стекла, включая Rose; прозрачность от цветного стекла до полностью прозрачных цветовых заливок с уменьшенным размытием.
+- Перетаскивание, сохранение положения, режим поверх окон, опциональный запуск с Windows.
 
-## Скачать
+## Features
 
-[Последний выпуск и установочный EXE](https://github.com/jekkvak-cyber/Jekk-Glass/releases/latest)
+- Animated flip clock, date, 31 lunar phases rendered from a photographic 4K NASA/LRO map.
+- Current and feels-like temperature, five-day forecast, animated sun, clouds, rain, snow, thunderstorm, wind and fog.
+- Weather refresh on launch or city change, then hourly.
+- Windows geolocation and manual search across 64,811 cities.
+- Russian, English and Simplified Chinese, persistent language selection and international city names.
+- Scale 300–1425 px, six glass colors including Rose, adjustable tint and backdrop blur.
+- Drag, save position, always-on-top and optional Windows startup.
 
-Нужна Windows 11 x64 и Microsoft Edge WebView2 Runtime. Закрой предыдущую копию, запусти Setup и следуй инструкции. Удаление — через «Установленные приложения». При включённом VPN Windows может определять не тот город; выбери его вручную в настройках.
+## Установка / Installation
 
-## Данные и конфиденциальность
+Windows 11 x64, Microsoft Edge WebView2 Runtime. Закрой предыдущий виджет перед обновлением. Установщик на трёх языках; удаление через «Установленные приложения». Windows может определять другой город при VPN — выбери вручную. Установщик не подписан сертификатом издателя.
 
-Для загрузки погоды в Open-Meteo передаются координаты центра выбранного города по HTTPS. Автопоиск ближайшего города выполняется локально. Программа не требует учётной записи, платного ключа или отдельной подписки. Windows управляет разрешением на геолокацию. Установщик не подписан сертификатом коммерческого издателя.
+Close the previous widget before upgrading. Three-language installer; uninstall through Windows Installed apps. VPN may affect Windows location: choose a city manually. Unsigned installer.
 
-Данные: [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращены поля и округлены координаты), [Open-Meteo](https://open-meteo.com/) (личное некоммерческое использование). В программе включены лицензии компонентов Microsoft. Независимый проект, не аффилирован с производителями устройств.
+## История обновлений / Release history
 
-## English
+- [4.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v4.0.0): три языка, Rose, улучшенная прозрачность и масштабирование / three languages, Rose theme, transparency and resizing improvements.
+- [3.0.3](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v3.0.3): 4K-карта NASA, 31 фаза, часовая погода / 4K NASA map, 31 phases, hourly weather.
 
-Desktop glass flip clock and weather widget for Windows 11 x64. Animated weather and moon phases, five-day forecast, location detection or manual city search, adjustable scale and transparency, five themes and optional startup.
-Обновление 3.0.3: 4K карта NASA/LRO, 31 фаза 1024×1024, погодные запросы при запуске и затем каждый час. Скриншоты демонстрируют ясную ночь в тестовом режиме. Туман стал чуть ярче.
+## Данные и конфиденциальность / Data & privacy
+
+Open-Meteo получает координаты выбранного города по HTTPS. Автопоиск ближайшего города выполняется локально. Программа не требует учётной записи или платного ключа. Разрешение на геолокацию управляется Windows.
+
+Open-Meteo receives the chosen city's coordinates over HTTPS. Nearest-city selection is local. No account or paid API key is required. Windows controls location permission.
+
+- [GeoNames](https://www.geonames.org/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): сокращены поля и округлены координаты / reduced fields and rounded coordinates.
+- [Open-Meteo](https://open-meteo.com/): personal non-commercial use.
+- [NASA SVS CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/), LRO/LROC, Arizona State University.
+- Лицензии компонентов Microsoft включены / Microsoft component licenses are included.
