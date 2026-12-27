@@ -1,3 +1,48 @@
+# Jekk Glass 5.0
+
+Стеклянный виджет часов, погоды, календаря и будильника для Windows 11 x64. / Glass flip clock, weather and personal planner for Windows 11 x64.
+
+**Автор / Author:** jekkvak · независимый проект / independent project.
+
+[**Скачать Jekk Glass 5.0 / Download 5.0**](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v5.0.0/Jekk-Glass-5.0-Setup-x64.exe) · [Описание и скриншоты / Release notes & screenshots](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v5.0.0)
+
+![Jekk Glass 5.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v5.0.0/01-widget-demo-ru.png)
+
+## Что нового в 5.0
+
+- Календарь событий с напоминаниями, журналом, поиском и фильтрами.
+- Несколько независимых будильников: дни недели, повтор, отложить на 5 минут, собственный WAV/MP3, встроенные звуки.
+- Цветовые индикаторы активных будильников и напоминаний.
+- Единый стеклянный дизайн, матовые настройки, плавные меню даты, времени и выбора. Окна расширяются по содержимому.
+- Девять языков: русский, английский, китайский, испанский, итальянский, хинди, арабский, немецкий, французский. Язык Windows определяется при первом запуске.
+- Прежние перекидные часы, шесть тем, масштабирование, полная прозрачность, геолокация, погодные эффекты и фазы Луны сохранены.
+- Напоминания и настройки хранятся локально. Для срабатывания будильника и напоминаний компьютер и виджет должны работать.
+
+## What's new in 5.0
+
+- Event calendar, reminders, searchable journal and filters.
+- Multiple alarms with weekday schedules, snooze, built-in sounds and custom WAV/MP3.
+- Color-coded alarm and reminder indicators.
+- Consistent glass UI, matte settings, animated pickers and adaptive window sizing.
+- Nine interface languages with automatic Windows language detection on first launch.
+- Classic flip clock, six themes, full transparency, scaling, weather animations, geolocation and lunar phases retained.
+- Local storage; the PC and widget must be running for alarms and reminders.
+
+[Календарь / Calendar](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v5.0.0/04-calendar-demo-ru.png) · [Будильник / Alarm](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v5.0.0/07-alarm-demo-ru.png) · [Настройки / Settings](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v5.0.0/03-settings-ru.png) · [Все изображения / All screenshots](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v5.0.0)
+
+## История версий / Version history
+
+- [5.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v5.0.0) — текущая версия / latest: календарь, будильники, 9 языков, новый интерфейс.
+- [4.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v4.0.0) — три языка, Rose и полная прозрачность.
+- [3.0.3](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v3.0.3) — 4K NASA Moon, погодные анимации.
+- [Все выпуски / All releases](https://github.com/jekkvak-cyber/Jekk-Glass/releases)
+
+> Windows 11 x64, WebView2 Runtime. Установщик не подписан сертификатом издателя / Unsigned installer. Скриншоты содержат демонстрационные данные / Screenshots show demo data.
+
+---
+
+## Архив описания предыдущей версии / Previous version documentation
+
 # Jekk Glass 4.0
 
 Стеклянный виджет часов и погоды для Windows 11 x64 / Glass flip clock and weather widget for Windows 11 x64.
