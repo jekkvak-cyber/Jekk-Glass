@@ -1,3 +1,31 @@
+# Jekk Glass 6.0 🇷🇺
+
+**Автор / Author:** jekkvak · независимый проект / independent project.
+
+Стеклянный виджет для Windows: перекидные часы, погода, календарь, напоминания, будильники, локальная музыка и интернет-радио. / Glass flip clock, weather, personal planner, local music player and internet radio.
+
+[**Скачать 6.0 / Download 6.0 (Windows x64)**](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/Jekk-Glass-6.0-Setup-x64.exe) · [Полное описание / Full release notes](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v6.0.0) · [Видео / Demo](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/Jekk-Glass-6.0-Demo.mp4) · [Все 19 скриншотов / Screenshots](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/Jekk-Glass-6.0-Screenshots.zip)
+
+| Погода / Weather | Музыка / Music | Радио / Radio |
+|---|---|---|
+| ![Weather](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/01-weather-ru.png) | ![Music](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/08-music-player.png) | ![Radio](https://github.com/jekkvak-cyber/Jekk-Glass/releases/download/v6.0.0/13-radio-ru.png) |
+
+## Что нового / What's new
+
+- 12 стеклянных тем, регулируемая прозрачность, Full Glass, 9 языков: русский, английский, китайский, испанский, итальянский, хинди, арабский, немецкий, французский.
+- Календарь, напоминания с журналом и поиском, будильники по дням недели.
+- Локальная медиатека из нескольких папок, поиск, сортировка, очередь, избранное, 8-полосный EQ и 4 формы живого спектра, нежная радуга, масштабирование списка.
+- Интернет-радио: 123 записи каталога, 98 предварительно заполненных адресов; автоматический выбор языка/региона, поиск, справочные частоты, избранное, свои станции, замена URL. AAC/AAC+ в приоритете. Доступность внешних потоков не гарантируется; отдельные форматы HLS могут не воспроизводиться.
+- **English:** 12 themes, nine languages (RU, EN, ZH, ES, IT, HI, AR, DE, FR), calendar, alarms and reminders. Local multi-folder library, search, sort, queue, favorites, eight-band EQ, four spectrum modes; 123 radio catalogue entries and editable custom streams. Radio playback depends on broadcaster, region and supported format.
+
+Windows 10 22H2 / Windows 11 x64, Microsoft WebView2 Runtime. Установщик не подписан сертификатом издателя / Unsigned installer. Проверено на Windows 11; чистая установка на другом компьютере не подтверждена. Все скриншоты демонстрационные. Internet is required for weather and radio, local music is available offline.
+
+**Предыдущие выпуски / Older releases:** [Windows 5.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v5.0.0) · [Android 5.0](https://github.com/jekkvak-cyber/Jekk-Glass/releases/tag/v5.0.0-android) · [All releases](https://github.com/jekkvak-cyber/Jekk-Glass/releases)
+
+---
+
+## Архив предыдущих версий / Archived previous-version documentation
+
 # Jekk Glass 5.0
 
 Стеклянный виджет часов, погоды, календаря и будильника для Windows 11 x64. / Glass flip clock, weather and personal planner for Windows 11 x64.
